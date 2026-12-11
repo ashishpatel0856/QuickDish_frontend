@@ -182,7 +182,7 @@ const Login = () => {
               <span className="ml-2 text-sm text-white/80">Remember me</span>
             </label>
             <Link to="/forgot-password" className="text-sm text-orange-400 hover:text-orange-300 font-medium">
-              Forgot Password?
+              
             </Link>
           </div>
 
